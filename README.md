@@ -66,3 +66,11 @@ Built on the same canonical evidence format and fully interoperable with the ope
 The substrate is maintained in the open. If it is useful to you, you can [sponsor AlgoVoi](https://github.com/sponsors/chopmob-cloud), or simply adopt it and build.
 
 Christopher Hopley / AlgoVoi
+
+## Related
+
+<!-- related:begin -->
+- [`algovoi-product-atlas`](https://github.com/chopmob-cloud/algovoi-product-atlas): the generated map of every product and the elements it touches
+- [`chopmob-cloud.github.io`](https://github.com/chopmob-cloud/chopmob-cloud.github.io): the AlgoVoi substrate hub
+- [`docs`](https://github.com/chopmob-cloud/docs): the canonical documentation source behind docs.algovoi.co.uk
+<!-- related:end -->
