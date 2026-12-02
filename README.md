@@ -70,7 +70,11 @@ Christopher Hopley / AlgoVoi
 ## Related
 
 <!-- related:begin -->
+Part of the AlgoVoi **documentation** category — [browse the documentation category](https://github.com/chopmob-cloud?tab=repositories&q=topic%3Adocumentation).
+
 - [`algovoi-product-atlas`](https://github.com/chopmob-cloud/algovoi-product-atlas): the generated map of every product and the elements it touches
 - [`chopmob-cloud.github.io`](https://github.com/chopmob-cloud/chopmob-cloud.github.io): the AlgoVoi substrate hub
 - [`docs`](https://github.com/chopmob-cloud/docs): the canonical documentation source behind docs.algovoi.co.uk
+- [`.github`](https://github.com/chopmob-cloud/.github): AlgoVoi organization profile
+- [`algovoi-keystone-sdk`](https://github.com/chopmob-cloud/algovoi-keystone-sdk): Documentation for the AlgoVoi keystone: verifying agentic-action keystone chains and agent passports offline…
 <!-- related:end -->
